@@ -1,0 +1,2 @@
+Esercizio in cui si confrontano 3 tipi di code di priorità: min-heap, Lista concatenata e Lista concatenata ordinata.
+il confronto mette in evidenza i tempi di esecuzione che le 3 code hanno nell'inserimento di elementi e nell'estrazione del valore minimo.
